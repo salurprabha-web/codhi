@@ -1,0 +1,27 @@
+name = "hievents-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hievents"
+database_id = "replace-me"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "hievents-files"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "replace-me"
+
+[[queues.producers]]
+binding = "EMAIL_QUEUE"
+queue = "hievents-email"
+
+[[queues.producers]]
+binding = "TICKET_QUEUE"
+queue = "hievents-tickets"
+
+[vars]
+JWT_ISSUER = "hievents"
